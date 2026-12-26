@@ -30,7 +30,7 @@
 
 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn:[https://www.linkedin.com/in/antara-kadam-5707aa458/]
 
 
 ⭐ Always curious to learn, build and grow!
